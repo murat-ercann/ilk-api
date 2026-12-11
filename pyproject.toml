@@ -1,0 +1,23 @@
+[project]
+name = "01-ilk-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Murat-ercan", email = "murat.ercan00.00@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.20.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+01-ilk-api = "_01_ilk_api:main"
+
+[tool.uv.build-backend]
+module-name = "_01_ilk_api"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
